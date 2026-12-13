@@ -9,7 +9,7 @@ function App() {
 
   return (
     <SidebarProvider>
-    <Router basename="/signal-ui">
+    <Router basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<Main />} />
         <Route path="/docs" element={<DocsPage />} />

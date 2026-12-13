@@ -2,7 +2,9 @@
 
 A minimalist, intent-driven UI system where components are laws, not presets. You copy the code. You own it. You change it. The system guides you instead of trapping you.
 
-Signal Layers exists because modern frontend UI has become over-configured, over-abstracted, and under-owned. This library fixes that through a revolutionary signal-based architecture where props are signals of intention, not configuration.
+Signal Layers exists because modern frontend UI has become over-configured, over-abstracted, and under-owned. This library fixes that through a signal-based architecture where props are signals of intention, not configuration.
+
+Live: <https://signalui.aryanbatras.com>
 
 ## 🚀 Quick Start
 
